@@ -81,3 +81,11 @@ function Create-RGAndSA {
         $_
     }
 }
+
+$RgName = 'Test-RG'
+$Location = 'westus2'
+$StorageName = 'flk789adgjhg23'
+
+Create-RGAndSA -RgName $RgName`
+    -Location $Location`
+    -StorageName $StorageName
